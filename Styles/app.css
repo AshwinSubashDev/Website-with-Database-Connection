@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400;1,700&family=Rationale&display=swap');
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    font-family: 'Rationale', sans-serif;
+    background-color: black;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+header {
+    text-align: center;
+    padding-block: 1em;
+    font-family: 'Charis SIL', serif;
+}
+
+header nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    color: white;
+    padding-inline: 2em;
+}
+
+header nav li:first-child {
+    margin-right: auto;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    padding-top: .5em;
+}
+
+#HeaderBackground {
+    background-image: url("../Images/99f631c7dcceed745c6c232d1f1c3c77cea6cc41-1500x1000.png");
+    background-size: cover;
+    padding-top: 12%;
+}
+
+#HeaderText {
+    background-color: #89CFF0;
+    padding: 1em;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    gap: 1em;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding: 1em;
+}
+
+section {
+    padding: 1em;
+}
+
+section:nth-of-type(even) {
+    background-color: hsl(199, 50%, 85%);
+}
+
+section:nth-of-type(odd) {
+    background-color: hsl(199, 90%, 85%);
+}
+
+p {
+    padding: 0.5em 0;
+}
+
+.wide {
+    grid-column: 1 / -1;
+}
+
+main.three-across {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1400px;
+}
+
+@media (max-width: 900px) {
+    main.three-across {
+        grid-template-columns: 1fr;
+    }
+}
+
+.msg {
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 0.4em;
+    border-bottom: 1px solid black;
+}
+
+label {
+    display: block;
+    margin-top: 0.6em;
+}
+
+input,
+select,
+button {
+    font: inherit;
+    padding: 0.3em;
+    max-width: 100%;
+}
+
+button,
+.btn {
+    margin-top: 0.8em;
+    cursor: pointer;
+}
+
+.danger {
+    background: #b00020;
+    color: white;
+}
+
+footer {
+    background-color: #89CFF0;
+    padding: 1em;
+}
+
+footer a {
+    color: black;
+}
+
+.flash {
+    max-width: 1200px;
+    margin: 1em auto 0;
+    padding: 0.8em 1em;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.flash.ok {
+    background: #d4f4dd;
+    color: #0b5a23;
+}
+
+.flash.error {
+    background: #fbd5d9;
+    color: #8a0016;
+}
+
+.flash.warn {
+    background: #fff0c2;
+    color: #6b4b00;
+}
